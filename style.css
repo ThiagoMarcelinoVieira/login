@@ -1,0 +1,73 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: transparent;
+    background-image: url('img/backlogin.png');
+}
+h2{
+    color: #fff;
+    text-align: center;
+    margin-top: 10px;
+    font-size: 45px;
+    font-weight: bold;
+}
+form{
+    padding: 20px;
+    text-align: center;
+    color: #fff;
+}
+div.login{
+    backdrop-filter: blur(7px);
+    width: 550px;
+    margin: 50px auto;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    height: 500px;
+    border: #fff 3px solid;
+}
+
+input[type="text"], input[type="password"]{
+    width: 85%;
+    padding: 10px;
+    border: none;
+    border-radius: 15px;
+    height: 30px;
+    margin-left: 20px;
+    font-size: 17px;
+}
+.label{
+    font-size: 20px;
+    margin-top: 32px;
+    display: block;
+}
+
+button{
+    width: 70%;
+    padding: 10px;
+    border: none;
+    border-radius: 15px;
+    background-color: #4CAF50;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    margin-top: 40px;
+}
+i{
+    position: relative;
+    right: 45px;
+    top: 7px;
+    color: #333;
+    font-size: 25px;
+}
+
+button:hover{
+    background-color: #45a049;
+}
+.erro{
+    color: red;
+    text-align: center;
+    font-size: 25px;
+    margin-top: 20px;
+    font-weight: bold;
+}
